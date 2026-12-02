@@ -16,7 +16,7 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-**Ex-CTO and hands-on engineer coding since 2001. Kubernetes-certified (CKA, CKAD, CKS), building high-load distributed systems for FinTech, AI and Robotics.**
+**Ex-CTO and hands-on engineer, engineering since 2001. Kubernetes-certified (CKA, CKAD, CKS), building high-load distributed systems for FinTech, AI and Robotics.**
 
 # What are my core skills? 🎯
 ✔ Distributed high-load with custom pipelining (in Go/Node/Python/PHP/Java/C++) in K8s clusters for FinTech/AI/Robotics \
@@ -43,7 +43,7 @@ I enjoy working with Terraform & Ansible in AWS and GCP environments.
 
 ### Who am I?
 
-I am a developer, technical consultant and ex-CTO who has been building systems that have to stay up under real load since 2001.
+I am a developer, technical consultant and ex-CTO, engineering since 2001: building systems that have to stay up under real load.
 I hire, train and lead cross-functional teams, and I still write production code myself.
 
 I code everything that can be scripted, compiled or used as a microservice or a blockchain smart contract
