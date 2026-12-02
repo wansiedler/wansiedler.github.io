@@ -16,7 +16,7 @@ social: true # includes social icons at the bottom of the page
 
 ---
 
-**Ex-CTO and hands-on engineer, engineering since 2001. Kubernetes-certified (CKA, CKAD, CKS), building high-load distributed systems for FinTech, AI and Robotics.**
+**Engineering since 2001. Ex-CTO and hands-on engineer, Kubernetes-certified (CKA, CKAD, CKS), building high-load distributed systems for FinTech, AI and Robotics.**
 
 # What are my core skills? 🎯
 ✔ Distributed high-load with custom pipelining (in Go/Node/Python/PHP/Java/C++) in K8s clusters for FinTech/AI/Robotics \
