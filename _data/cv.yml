@@ -1,0 +1,109 @@
+- title: ""
+  type: map
+  contents:
+    - name: Full Name
+      value: Alexander Paul Wansiedler
+    - name: Position
+      value: Senior Full Stack/Web3/DevOps Software Engineer
+    - name: Email
+      value: alexander@wansiedler.com
+    - name: Phone
+      value:  
+    - name: Telegram
+      value: <a href="https://t.me/wansiedler">wansiedler</a> (click me)
+    - name: Location
+      value: Munich, Bavaria, Germany
+#    - name: Profiles
+#      value:
+#        - LinkedIn: https://linkedin.com/in/wansiedler
+#        - Twitter: https://twitter.com/0xWansiedler
+#        - Telegram: https://t.me/wansiedler
+
+- title: Summary
+  type: text
+  contents: |
+    Accomplished and results-driven Senior Web3/Full-Stack Engineer, engineering since 2001 across software,
+    DevOps, and system architecture in industries, including web3, digital media, finance, and IoT. 
+    Skilled in designing and implementing robust architectures and scalable CI/CD pipelines, 
+    with a strong agile focus on big data, zero-party data collection, user-friendly frontends, and high-performance backends.
+    Experienced mentor in TypeScript, Python and Rust, architecture, SOLID and agile principles.
+
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: Senior Full-Stack/DevOps
+      institution: Navflex
+      url: http://navflex.com
+      year: 2025
+    #      description:
+    #        - Lead development for zero-party data collection and big data applications.
+    #        - Backend: Transitioned from Django to FastAPI, Node.js with Express/Sequelize to Prisma; utilized ElasticSearch, S3, Docker, GitLab CI/CD, Apache Kafka, and Kubernetes on AWS.
+    #        - Frontend: Built and optimized applications using TypeScript, React, Next.js, and Chakra UI, with TDD.
+
+    - title: Senior Full Stack Software Engineer / DevOps
+      institution: Ippen Digital Media GmbH
+      url: https://www.ippen-digital.de/unternehmen/
+      year: 2021 - 2025
+      description:
+        - Lead development for zero-party data collection and big data applications.
+        - Backend: Transitioned from Django to FastAPI, Node.js with Express/Sequelize to Prisma; utilized ElasticSearch, S3, Docker, GitLab CI/CD, Apache Kafka, and Kubernetes on AWS.
+        - Frontend: Built and optimized applications using TypeScript, React, Next.js, and Chakra UI, with TDD.
+
+    - title: Senior Full Stack Software Engineer / DevOps
+      institution: Lexx Software Co. Ltd.
+      url: https://lexx-trade.com/
+      year: 2018 - 2021
+      description:
+        - Developed and managed a high-concurrency crypto-trading platform supporting thousands of assets.
+        - Backend: Developed using Golang, Node.js, PostgreSQL, and Redis within Docker Swarm.
+        - Frontend: Led team transition from Angular (NgRx) to Vue.js(Vuex, Pinia)/Quasar.
+
+    - title: CTO
+      institution: esave Ltd.
+      url: https://www.esaveag.com/
+      year: 2016 - 2018
+      description:
+        - Led integration of Swiss IoT street lighting systems.
+        - Oversaw hardware/software integration and deployment processes.
+
+- title: Education
+  type: time_table
+  contents:
+#    - title: Bachelor’s Degree in Linguistics
+#      institution: Moscow State Linguistic University
+#      location: Moscow, Russia
+#      year: 2012 - 2016
+#      description:
+#        - German/English studies with a focus on linguistics and translation
+    - title: Master of Computer Science
+      institution: Moscow Engineering Physics Institute (MEPhI)
+      location: Moscow, Russia
+      year: 2003 - 2009
+      description:
+        - Specialization in Electronics and Automation of Physical Facilities
+
+- title: Skills
+  type: nested_list
+  contents:
+    - title: Frontend Development
+      items:
+        - FSD/Module Federation with TDD, TypeScript  in React(TanStack Query/SWR, Chakra UI, Material-UI, shadcn)/Angular/Vue.js(Pinia,Vue-query,Quasar) with Webpack/Vite/Rollup/bun, WebAssembly
+    - title: Backend Stack Development
+      items:
+        - Microservices in TypeScript/Node.js/Next.js/Express/Fastify, Python/FastAPI/Django/Flask, Golang/gin, PHP/Symfony. RESTful APIs/WebSockets/GraphQL,
+    - title: DevOps & Infrastructure
+      items:
+        - Docker, Kubernetes, GitLab CI/CD/Github Actions, Terraform, Ansible, Prometheus, Grafana, ELK Stack, AWS/Google Cloud/Azure, Heroku/Netlify/Vercel, Cloudflare, Nginx/Apache
+    - title: Databases
+      items:
+        - SQL PostgreSQL/MySQL/MariaDB, NoSQL ElasticSearch/MongoDB, Firebase, S3, BM with Redis/Apache Kafka/RabbitMQ
+
+- title: Languages
+  type: map
+  contents:
+    - language: German
+      fluency: native
+    - language: English
+      fluency: C1-C2
+    - language: Chinese
+      fluency: A2-B1
