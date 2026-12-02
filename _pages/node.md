@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 
 # Senior Full Stack / Web3 Node Engineer
 
-Results-driven **Senior Full-Stack/Web3/GitOps Engineer** with over **20 years** of experience in software engineering, DevOps, and system architecture across industries including **digital media, finance, and IoT**.  
+Results-driven **Senior Full-Stack/Web3/GitOps Engineer** with experience since **2001** in software engineering, DevOps, and system architecture across industries including **digital media, finance, and IoT**.  
 Specializing in:
 
 - **Rust/Solidity** for Solana and Ethereum smart contracts
