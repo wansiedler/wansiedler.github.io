@@ -87,15 +87,15 @@ My family and team, TypeScript, Go and Python, well-run Kubernetes clusters and 
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Vyper](https://img.shields.io/badge/Vyper-2E2E2E?style=for-the-badge&logo=ethereum&logoColor=white)
+![Vyper](https://img.shields.io/badge/Vyper-2E2E2E?style=for-the-badge&logoColor=white)
 ![Arbitrum](https://img.shields.io/badge/Arbitrum-28A0F0?style=for-the-badge&logo=arbitrum&logoColor=white)
 ![Optimism](https://img.shields.io/badge/Optimism-FF0420?style=for-the-badge&logo=optimism&logoColor=white)
 ![Polygon](https://img.shields.io/badge/Polygon-8247E5?style=for-the-badge&logo=polygon&logoColor=white)
-![Binance Smart Chain](https://img.shields.io/badge/Binance_Smart_Chain-F3BA2F?style=for-the-badge&logo=binance&logoColor=white)
+![BNB Chain](https://img.shields.io/badge/BNB_Chain-F3BA2F?style=for-the-badge&logo=binance&logoColor=white)
 ![Solana](https://img.shields.io/badge/Solana-000000?style=for-the-badge&logo=solana&logoColor=white)
 ![Aptos](https://img.shields.io/badge/Aptos-000000?style=for-the-badge&logo=aptos&logoColor=white)
 ![SUI](https://img.shields.io/badge/SUI-6CACE4?style=for-the-badge&logo=sui&logoColor=white)
-![Fantom](https://img.shields.io/badge/Fantom-1969FF?style=for-the-badge&logo=fantom&logoColor=white)
+![Sonic](https://img.shields.io/badge/Sonic-1969FF?style=for-the-badge&logoColor=white)
 ![Flow](https://img.shields.io/badge/Flow-00EF8B?style=for-the-badge&logo=flow&logoColor=white)
 ![Near](https://img.shields.io/badge/Near-000000?style=for-the-badge&logo=near&logoColor=white)
 ![Polkadot](https://img.shields.io/badge/Polkadot-E6007A?style=for-the-badge&logo=polkadot&logoColor=white)
@@ -168,7 +168,6 @@ My family and team, TypeScript, Go and Python, well-run Kubernetes clusters and 
   <a href="https://www.linkedin.com/in/wansiedler/"><img alt="Resume" src="https://img.shields.io/badge/My-Resume-00775b.svg?style=flat-square" /></a>
   <a href="https://github.com/wansiedler"><img alt="GitHub" src="https://img.shields.io/badge/My-GitHub-333333.svg?style=flat-square" /></a>
   <a href="https://linktr.ee/wansiedler"><img alt="Links" src="https://img.shields.io/badge/All-Links-maroon.svg?style=flat-square" /></a>
-  <img alt="Views" src="https://komarev.com/ghpvc/?username=wansiedler&style=flat-square&color=ff69b4&label=Views" />
 </p>
 
 <img class="repo-img-light" alt="wansiedler" style="margin: 0 auto;max-width: 75%;" src="https://leetcard.jacoblin.cool/wansiedler?theme=light&font=Inter&ext=activity">
