@@ -168,6 +168,7 @@ My family and team, TypeScript, Go and Python, well-run Kubernetes clusters and 
   <a href="https://www.linkedin.com/in/wansiedler/"><img alt="Resume" src="https://img.shields.io/badge/My-Resume-00775b.svg?style=flat-square" /></a>
   <a href="https://github.com/wansiedler"><img alt="GitHub" src="https://img.shields.io/badge/My-GitHub-333333.svg?style=flat-square" /></a>
   <a href="https://linktr.ee/wansiedler"><img alt="Links" src="https://img.shields.io/badge/All-Links-maroon.svg?style=flat-square" /></a>
+  <img alt="Views" src="https://komarev.com/ghpvc/?username=wansiedler&style=flat-square&color=ff69b4&label=Views" />
 </p>
 
 <img class="repo-img-light" alt="wansiedler" style="margin: 0 auto;max-width: 75%;" src="https://leetcard.jacoblin.cool/wansiedler?theme=light&font=Inter&ext=activity">
